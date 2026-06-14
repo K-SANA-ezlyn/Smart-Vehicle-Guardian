@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+folium
+streamlit-folium
+matplotlib
+reportlab
+opencv-python
+Pillow
+requests
